@@ -30,7 +30,7 @@ python3 generator/sensor_emulator.py
 
 Render (darmowy plan): po 15 minutach bez ruchu aplikacja jest usypiana, a pierwsze żądanie po przerwie trwa około minuty.
 
-Aplikacja wdrożona jest na darmowym planie baz danych, toteż w dniu 4 grudnia 2026 maszyna zostanie zatrzymana i będzie wymagana rekonfiguracja. W przypadku sprawdzania repozytorium po tej dacie konieczne będzie skontaktowanie się z autorem repozytorium.
+Aplikacja wdrożona jest na darmowym planie baz danych, toteż w dniu 19 stycznia 2027 maszyna zostanie zatrzymana i będzie wymagana rekonfiguracja. W przypadku sprawdzania repozytorium po tej dacie konieczne będzie skontaktowanie się z autorem repozytorium.
 
 
 ## Wykorzystanie agentów AI i LLM
